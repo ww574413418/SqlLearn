@@ -53,3 +53,5 @@ select  DATE_FORMAT(trans_date, '%Y-%m') as month,
 from Transactions
 group by country,DATE_FORMAT(trans_date, '%Y-%m')
 
+
+
